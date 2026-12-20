@@ -6,6 +6,13 @@ title: H5P × p5.js 萬用專案：任何 H5P 題型都能接　作業筆記
 
 # H5P × p5.js 萬用專案：任何 H5P 題型都能接　作業筆記
 
+:::info
+🌐 **作品網站（可直接執行）**：https://odsiii153-ai.github.io/20261216/
+📦 **程式碼壓縮檔下載**：https://odsiii153-ai.github.io/20261216/%E7%B9%B3%E4%BA%A4/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261220/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261220_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
+💻 **GitHub 原始碼**：https://github.com/odsiii153-ai/20261216
+📝 **HackMD 筆記**：https://hackmd.io/@jiesyun/ryVQemrbQe
+:::
+
 ## 詢問AI_1
 
 > 需求卡｜結果：部分成功｜2026/12/20 16:56:04
@@ -511,7 +518,7 @@ function fitText(s, w) {
 
 ## 作業檢核清單
 
-> 完成 2 / 10 項（打包時間：2026/12/20 17:23:26）
+> 完成 2 / 10 項（打包時間：2026/12/20 17:29:58）
 
 - [x] 有詢問 AI 的筆記紀錄（2 段）
 - [x] 驗收條件全部通過（5 / 5）
